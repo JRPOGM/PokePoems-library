@@ -117,7 +117,7 @@ This will include a total of 403+ pages of original work about and inspired by t
 - [Tarnished Beauty](/pokemon/0101stantler) ![pixel art](/pixels/0101pix.png)
 - [Born With a Brush](/pokemon/0102smeargle) ![pixel art](/pixels/0102pix.png)
 - [Milc](/pokemon/0103miltank) ![pixel art](/pixels/0103pix.png)
-- Born In Darkness ![pixel art](/pixels/0000pix.png)
+- [Born In Darkness](/pokemon/0104larvitar) ![pixel art](/pixels/0104pix.png)
 
 ### Generation 3
 
