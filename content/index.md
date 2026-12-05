@@ -9,6 +9,8 @@ This static site is a library of all the original poetry, hand-drawn artwork and
 This will include a total of 403+ pages of original work about and inspired by the Pokémon featured on their pages. Pages will be live one at a time, as the poems are posted first on AllPoetry the same day. They will be organized by the nine Generations they were written in as bulk projects.
 </blockquote>
 
+<footer><i>The poem titles are clickable links. The pixel icons are visual flair, not interactable icons.</i></footer>
+
 ### Generation 1
 
 - [The Son and The Soil](/pokemon/0001bulbasaur) ![pixel art](/pixels/0001pix.png)
